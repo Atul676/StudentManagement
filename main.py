@@ -5,7 +5,8 @@ while True:
     print("1. Add a Student")
     print("2. Display All Students")
     print("3. Search for a Student")
-    print("4. Exit")
+    print("4. Delete a Student")
+    print("5. Exit")
     
     choice = int(input("Enter your choice (1-5): ")) 
     
@@ -23,7 +24,11 @@ while True:
         student_id = int(input("Enter Student ID to search: "))
         student.search_student(student_id)
     
-    elif choice == 4:
+    elif choice == 4:         
+        student_id = int(input("Enter Student ID to delete: "))
+        student.delete_student(student_id) 
+        
+    elif choice == 5:
         print("Exiting the program. Goodbye!")
         break
         

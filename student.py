@@ -36,5 +36,15 @@ def search_student(student_id):
     print(f"Student with ID '{student_id}' not found.")
     return None
 
+def delete_student(student_id):
+    for student in students_db:
+        if student['id'] == student_id:
+            students_db.remove(student)
+            print(f"Student with ID {student_id} deleted successfully!")
+            return True
+            
+    print(f"Student with ID '{student_id}' not found.")
+    return False
+
 
 
