@@ -1,5 +1,5 @@
 import student
-
+print("Welcome to Student Management System")
 while True:
     print("Student Management System")
     print("1. Add a Student")
